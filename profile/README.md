@@ -14,11 +14,21 @@ cites the legal basis of every finding, and carries the team from first draft to
 In <b>French</b>, <b>Arabic</b> or <b>English</b>.
 </p>
 
+<br>
+
+<a href="https://easiness-hence-peroxide.ngrok-free.dev">
+  <img src="https://raw.githubusercontent.com/derham20/.github/main/profile/assets/demo.png" alt="Live demo: click to open Derham in your browser" width="100%">
+</a>
+
+<h3>👉 <a href="https://easiness-hence-peroxide.ngrok-free.dev">easiness-hence-peroxide.ngrok-free.dev</a></h3>
+
+<sub>Click the preview or the link to open the live app. On the first visit ngrok shows a notice: click <b>Visit Site</b>.</sub>
+
+<br><br>
+
 <a href="https://easiness-hence-peroxide.ngrok-free.dev"><img src="https://img.shields.io/badge/Live_demo-Open_Derham-ff9500?style=for-the-badge&labelColor=09090b" alt="Live demo"></a>
 <a href="https://github.com/derham20/derham"><img src="https://img.shields.io/badge/Platform-derham-ff9500?style=for-the-badge&logo=github&logoColor=ff9500&labelColor=09090b" alt="Platform repository"></a>
 <a href="https://github.com/derham20/data"><img src="https://img.shields.io/badge/Law_corpus-data-ff9500?style=for-the-badge&logo=github&logoColor=ff9500&labelColor=09090b" alt="Law corpus repository"></a>
-
-<sub>The demo runs behind an ngrok tunnel: on the first visit, click <b>Visit Site</b> on ngrok's notice.</sub>
 
 <br><br>
 
@@ -55,10 +65,6 @@ amounts are in DZD, and the text may be French, Arabic or English. Derham is bui
 <img src="https://raw.githubusercontent.com/derham20/.github/main/profile/assets/divider.png" width="100%" alt="">
 
 ## What it does
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/derham20/.github/main/profile/assets/analysis.png" width="100%" alt="A contract analysed by Derham: compliance score, AI recommendation, key facts and findings">
-</p>
 
 <table>
   <tr>
